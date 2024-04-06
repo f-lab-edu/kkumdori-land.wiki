@@ -71,7 +71,7 @@
 - [SpringBoot에서 Redis 사용하기](https://bcp0109.tistory.com/328)
 ### redis
 - 장점: 다양한 기능의 제공
-- 단점: 싱글 스레드로 멀티스레드를 할 수 없음
+- 단점: 싱글 스레드로 멀티스레딩을 할 수 없음
 ### memcached
 - 장점: 굉장히 가볍고, 멀티스레딩의 지원
 - 단점: 일반 text를 지원
@@ -79,3 +79,21 @@
 ### 결정(24.04.06)
 - redis를 사용한다.
     - session storage로 redis를 사용하기 때문에 같이 사용할 수 있다.
+
+# 개발 환경
+## 방안
+### 참조
+- [dockerizing spring boot application](https://www.baeldung.com/dockerizing-spring-boot-application)
+### 로컬에 다 띄워두고 하기
+- 장점
+    - 로컬 개발 환경만 설정하면 개발이 편하다.
+- 단점
+    - 로컬 개발 환경을 설정해야 한다.
+### docker compose를 이용해 만들기
+- 장점
+    - 여러 도구들을 함께 사용할 수 있다.
+- 단점
+    - 컨테이너에 대해서 설정할 수 있어야 한다.
+### 결정(24.04.06)
+- docker compose를 사용한다.
+    - 본인의 개발환경이 나눠지지 않는 것을 희망했다.
