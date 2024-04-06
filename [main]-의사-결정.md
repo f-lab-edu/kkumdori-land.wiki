@@ -37,15 +37,18 @@
 - 장점
     - 친구 관계를 성능 좋게 나타낼 수 있다.
 - 단점
-    - 관리 포인트가 늘어난다.
-    - 초기에는 그래프로 표현하지 않아도 충분히 대응 가능하다.
-- 참조
-    - [Neo4j](https://velog.io/@profitgyu/%EA%B7%B8%EB%9E%98%ED%94%84-DB-neo4j)
-    - [카카오의 오픈소스 Ep1 - 대용량 분산 그래프DB "S2Graph"](https://tech.kakao.com/2016/01/29/opensource-1-s2graph/)
-    - [뉴스-피드-시스템-설계](https://velog.io/@gidskql6671/%EB%89%B4%EC%8A%A4-%ED%94%BC%EB%93%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%84%A4%EA%B3%84)
-    - [그래프 데이터베이스로 친구 서비스 도입하기 - WADIZ](https://blog.wadiz.kr/%EA%B7%B8%EB%9E%98%ED%94%84-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4%EB%A1%9C-%EC%B9%9C%EA%B5%AC-%EC%84%9C%EB%B9%84%EC%8A%A4-%EB%8F%84%EC%9E%85%ED%95%98%EA%B8%B0/)
-- MySQL 등 RDB를 사용하기
-    - [[DB] 친구 테이블 ERD 설계, 친구 목록 조회 기능 구현(Querydsl 셀프 조인)](https://ksh-coding.tistory.com/75)
+    - RDB는 필요하니 관리 포인트가 늘어난다.
+### MySQL 등 RDB를 사용하기
+- 장점
+    - 친구 이외 도메인도 포함해 활용이 가능하다.
+- 단점
+    - 친구 관계를 표현하는데 트래픽이 늘어날 수록 문제가 발생할 수 있다.
+### 참조
+- [Neo4j](https://velog.io/@profitgyu/%EA%B7%B8%EB%9E%98%ED%94%84-DB-neo4j)
+- [카카오의 오픈소스 Ep1 - 대용량 분산 그래프DB "S2Graph"](https://tech.kakao.com/2016/01/29/opensource-1-s2graph/)
+- [뉴스-피드-시스템-설계](https://velog.io/@gidskql6671/%EB%89%B4%EC%8A%A4-%ED%94%BC%EB%93%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%84%A4%EA%B3%84)
+- [그래프 데이터베이스로 친구 서비스 도입하기 - WADIZ](https://blog.wadiz.kr/%EA%B7%B8%EB%9E%98%ED%94%84-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4%EB%A1%9C-%EC%B9%9C%EA%B5%AC-%EC%84%9C%EB%B9%84%EC%8A%A4-%EB%8F%84%EC%9E%85%ED%95%98%EA%B8%B0/)
+- [[DB] 친구 테이블 ERD 설계, 친구 목록 조회 기능 구현(Querydsl 셀프 조인)](https://ksh-coding.tistory.com/75)
 
 ### 결정 (24.04.06)
 1. 우선 RDB로 구현해 본다.
