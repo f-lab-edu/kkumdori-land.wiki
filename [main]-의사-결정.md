@@ -66,6 +66,16 @@
 
 # 캐싱
 ## 방안
-### Redis
-### Memcached
-## 결정
+### 참조
+- [Redis와 Memcached 비교](https://aws.amazon.com/ko/elasticache/redis-vs-memcached/)
+- [SpringBoot에서 Redis 사용하기](https://bcp0109.tistory.com/328)
+### redis
+- 장점: 다양한 기능의 제공
+- 단점: 싱글 스레드로 멀티스레드를 할 수 없음
+### memcached
+- 장점: 굉장히 가볍고, 멀티스레딩의 지원
+- 단점: 일반 text를 지원
+
+### 결정(24.04.06)
+- redis를 사용한다.
+    - session storage로 redis를 사용하기 때문에 같이 사용할 수 있다.
