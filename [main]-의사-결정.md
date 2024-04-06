@@ -50,7 +50,12 @@
         - session cluster
             - 장점: 세션 유지 및 SPoF가 대응된다.
             - 단점: 관리가 어렵다.
-### 결정
+### JWT
+- 장점
+    - 표준 기술로 별도 인증없이 가능하다.
+- 단점
+    - refreshToken 관리가 필요하다.
+### 결정(24.04.06)
 - session server를 이용한다.
     - redis의 session을 이용해보고 싶다.
     - 트래픽을 강하게 줘서 redis를 터쳐 보고 싶다.
@@ -58,3 +63,9 @@
 - 결정하지 않은 다른 방안에 대한 평가
     - sticky session: 로드 밸런서에 대해 설정하는게 필요해 프로젝트 취지에 맞지 않다.
     - session cluster: redis cluster를 이용하는 방법으로 굳이라는 생각이 들었다.
+
+# 캐싱
+## 방안
+### Redis
+### Memcached
+## 결정
