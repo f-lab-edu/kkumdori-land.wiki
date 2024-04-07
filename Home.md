@@ -1,1 +1,1 @@
-Welcome to the kkumdori-land wiki!
+![DALL·E 2024-04-07 12 03 30 - Envision a cartoon-style illustration that vividly brings to life a whimsical blue sky, filled with exaggerated, fluffy clouds that almost seem to bou](https://github.com/f-lab-edu/kkumdori-land/assets/29042329/6c2ba3e1-cc3b-4bbc-92e0-91c52322c7ec)
