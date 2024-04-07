@@ -30,6 +30,7 @@
 - [그래프 데이터베이스로 친구 서비스 도입하기 - WADIZ](https://blog.wadiz.kr/%EA%B7%B8%EB%9E%98%ED%94%84-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4%EB%A1%9C-%EC%B9%9C%EA%B5%AC-%EC%84%9C%EB%B9%84%EC%8A%A4-%EB%8F%84%EC%9E%85%ED%95%98%EA%B8%B0/)
 - [[DB] 친구 테이블 ERD 설계, 친구 목록 조회 기능 구현(Querydsl 셀프 조인)](https://ksh-coding.tistory.com/75)
 - [[RDBMS] PostgreSQL vs MySQL 차이 (fear. 버전을 막론하고)](https://uminoh.tistory.com/32#google_vignette)
+- [[MySQL]InnoDB VS MyISAM](https://velog.io/@gillog/DBInnoDB-VS-MyISAM)
 ## 결정
 ### 24.04.06
 1. 우선 RDB로 구현해 본다.
