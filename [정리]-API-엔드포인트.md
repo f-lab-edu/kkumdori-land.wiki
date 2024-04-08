@@ -155,9 +155,9 @@
         }
     }
     ```
-### 피드 수정
+### 피드 수정(:feedId)
 - path
-    - PATCH:/api/feed
+    - PATCH:/api/feed/:feedId
 - description
     - 자신의 피드 리스트를 조회합니다.
 - request
